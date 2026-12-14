@@ -1,2 +1,3 @@
-# quix-releases
-QuixClient — instaladores e atualizações (Windows)
+# QuixClient
+
+O Minecraft, à tua maneira: https://quixlauncher.github.io/
